@@ -1,0 +1,129 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #ffffff;
+    color: #111;
+    margin: 40px;
+}
+
+/* Header */
+.header {
+    border-bottom: 3px solid #bb1919;
+    padding-bottom: 10px;
+    margin-bottom: 30px;
+}
+
+/* Form */
+form {
+    max-width: 900px;
+    margin: auto;
+}
+
+input {
+    width: 100%;
+    padding: 14px 20px;
+    border-radius: 30px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+
+button {
+    margin-top: 15px;
+    background: #bb1919;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 20px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* Iframe */
+iframe {
+    width: 100%;
+    height: 450px;
+    margin-top: 30px;
+    border-radius: 15px;
+    border: 1px solid #ddd;
+}
+
+/* Result boxes */
+.result, .summary {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 20px;
+    border-radius: 12px;
+    border: 1px solid #e5e5e5;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    color: #777;
+    margin-top: 50px;
+}
+
+/* Toggle */
+.theme-toggle {
+    position: fixed;
+    top: 20px;
+    right: 30px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.switch {
+    position: relative;
+    width: 42px;
+    height: 22px;
+}
+
+.switch input {
+    display: none;
+}
+
+.slider {
+    background: #ccc;
+    border-radius: 22px;
+    position: absolute;
+    inset: 0;
+    cursor: pointer;
+}
+
+.slider::before {
+    content: "";
+    position: absolute;
+    height: 18px;
+    width: 18px;
+    left: 2px;
+    bottom: 2px;
+    background: white;
+    border-radius: 50%;
+    transition: 0.3s;
+}
+
+input:checked + .slider {
+    background: #bb1919;
+}
+
+input:checked + .slider::before {
+    transform: translateX(20px);
+}
+
+/* DARK MODE */
+body.dark {
+    background: #121212;
+    color: #f1f1f1;
+}
+
+body.dark input,
+body.dark .result,
+body.dark .summary {
+    background: #1e1e1e;
+    color: #f1f1f1;
+    border: 1px solid #333;
+}
+
+body.dark iframe {
+    border: 1px solid #333;
+}
